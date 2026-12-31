@@ -26,7 +26,7 @@ require (
 	go.opentelemetry.io/collector/pipeline v1.51.1-0.20260212100729-5a059d1d6718
 	go.opentelemetry.io/collector/receiver/receivertest v0.145.1-0.20260212100729-5a059d1d6718
 	go.uber.org/zap v1.27.1
-	golang.org/x/text v0.34.0
+	golang.org/x/text v0.39.0
 )
 
 require (
